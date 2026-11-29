@@ -15,6 +15,11 @@ Hyprland keybinding to open a tmux session.
 
 Plugin id: `Maximilian-Maag.tmux`.
 
+## Requirements
+
+- `tmux` — the plugin themes the installed multiplexer; it does not ship one.
+- Hyprland for the keybinding.
+
 ## Install
 
 ```bash
